@@ -1,0 +1,121 @@
+/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.internship-container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Header Section with Logo */
+.header-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.header-section h1 {
+    color: #333;
+    font-weight: 700;
+}
+
+/* Grid for Internship Cards */
+.internship-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Individual Card Styling */
+.internship-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 5px solid #ff7e5f; /* Accent color border */
+}
+
+.internship-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.internship-card h3 {
+    margin-top: 0;
+    color: #e85a71;
+    font-size: 1.4em;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.internship-card p {
+    color: #555;
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+}
+
+.internship-card p i {
+    color: #e85a71;
+    margin-right: 12px;
+    width: 20px; /* To align text properly */
+    text-align: center;
+}
+
+/* Button Styling */
+.details-btn {
+    display: inline-block;
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    text-align: center;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(255, 126, 95, 0.4);
+}
+
+.details-btn:hover {
+    background: linear-gradient(45deg, #feb47b, #ff7e5f);
+    transform: scale(1.05);
+}
+
+
+/* Responsive Design for Mobile */
+@media (max-width: 992px) {
+    .internship-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .internship-card {
+        padding: 25px;
+    }
+
+    .header-section h1 {
+        font-size: 1.8em;
+    }
+}
